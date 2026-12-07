@@ -41,7 +41,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
-
+/*
 @Composable
 fun NavigationExampleApp(modifier: Modifier) {
 
@@ -117,4 +117,4 @@ fun SecondScreen(navController: NavController, modifier: Modifier, parameter: St
         }
     }
 }
-
+*/
